@@ -17,6 +17,7 @@ test("login without page object", async ({ page }) => {
   );
 });
 
+
 test("Login with page object", async ({ page }) => {
   const loginPage = new LoginPage(page);
   await loginPage.goto();
