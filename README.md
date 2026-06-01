@@ -5,7 +5,7 @@ This is the repository for the LinkedIn Learning course `learning-playwright`. T
 ![learning-playwright][lil-thumbnail-url]
 
 ## Course Description
-
+ 
 It’s no surprise that Playwright has joined the ranks of other top-rated open-source automation tools. Playwright’s comprehensive feature set allows testers and developers to quickly create new test automation projects without having to combine multiple libraries and other tools. Whether you’re a manual tester, a quality assurance specialist, a software developer, or a seasoned automation engineer, this course offers hands-on, practical experience with using some of the most important features of Playwright. Join instructor Butch Mayhew as he takes you through the essentials and prepares you to start writing, running, analyzing, and debugging your first test.
 
 _See the readme file in the main branch for updated instructions and information._
